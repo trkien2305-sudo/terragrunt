@@ -1,1 +1,1 @@
-locals { env = "prod" }
+locals { env = "dev" }
